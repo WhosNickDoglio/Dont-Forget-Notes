@@ -19,7 +19,7 @@ metro = "1.6.1"
 android-app = { id = "com.android.application", version.ref = "agp" }
 android-library = { id = "com.android.library", version.ref = "agp" }
 android-lint = { id = "com.android.lint", version.ref = "agp" }
-app-versioning = { id = "io.github.reactivecircus.app-versioning", version = "1.6.0" }
+app-versioning = { id = "io.github.reactivecircus.app-versioning", version = "2.0.0" }
 cacheFix = { id = "org.gradle.android.cache-fix", version.ref = "cacheFix" }
 convention-app = { id = "dev.whosnickdoglio.convention.android.app", version.ref = "convention-plugin" }
 convention-android-library = { id = "dev.whosnickdoglio.convention.android.library", version.ref = "convention-plugin" }
